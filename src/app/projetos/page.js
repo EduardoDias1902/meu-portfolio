@@ -53,7 +53,10 @@ export default function Projetos() {
         gap: '24px' 
       }}>
         {projetos.map((projeto, index) => (
-          <div 
+          <a 
+            href={projeto.link}
+            target="_blank"
+            rel="noopener noreferrer"
             key={projeto.id} 
             className={`glass project-card animate-fade-in delay-${(index % 3 + 1) * 100}`}
             style={{ 
@@ -102,7 +105,7 @@ export default function Projetos() {
                 </span>
               ))}
             </div>
-          </div>
+          </a>
         ))}
       </div>
     </main>
